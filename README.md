@@ -11,7 +11,7 @@ Nowoczesna aplikacja internetowa stworzona dla organizatorów wydarzeń e-sporto
 - **Panel Organizatora (Admina):** Zarządzanie drabinkami turniejowymi, zatwierdzanie zgłoszeń drużyn, dodawanie aktualności oraz generowanie raportów frekwencji.
 - **Wirtualny spacer / Galeria:** Prezentacja zaplecza sprzętowego, specyfikacji komputerów, strefy VIP oraz sceny głównej.
 
-## 🛠️ Technologie
+##  Technologie
 
 Projekt został zbudowany przy użyciu nowoczesnego stosu technologicznego:
 
