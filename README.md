@@ -1,8 +1,8 @@
-# 🎮 Arena E-Sportowa - System Organizacji Turniejów i Rezerwacji
+#  Arena E-Sportowa - System Organizacji Turniejów i Rezerwacji
 
 Nowoczesna aplikacja internetowa stworzona dla organizatorów wydarzeń e-sportowych oraz centrów gamingowych. Umożliwia przeglądanie nadchodzących rozgrywek, sprawdzanie dostępności stanowisk gamingowych i scen turniejowych w czasie rzeczywistym oraz rejestrację drużyn i zakup biletów przez graczy oraz kibiców.
 
-## ✨ Główne funkcjonalności
+##  Główne funkcjonalności
 
 - **System rejestracji i rezerwacji online:** Interaktywny kalendarz pozwalający na zgłaszanie drużyn do turniejów oraz rezerwację stref (scena główna, strefa PC Bootcamp, strefa konsolowa, pokoje streamerskie).
 - **Harmonogram turniejów i wydarzeń:** Aktualny grafik rozgrywek ligowych, kwalifikacji, LAN-party oraz transmisji na żywo.
@@ -21,7 +21,7 @@ Projekt został zbudowany przy użyciu nowoczesnego stosu technologicznego:
 - **Autoryzacja:** JSON Web Tokens (JWT) / NextAuth.js
 - **Płatności:** Integracja z Przelewy24 / Stripe
 
-## 📁 Struktura projektu
+##  Struktura projektu
 
 ```text
 esport-organizer-app/
@@ -38,7 +38,7 @@ esport-organizer-app/
 └── README.md           # Dokumentacja projektu
 ```
 
-## 🚀 Instalacja i uruchomienie lokalne
+##  Instalacja i uruchomienie lokalne
 
 Aby uruchomić projekt na własnym komputerze, wykonaj poniższe kroki:
 
